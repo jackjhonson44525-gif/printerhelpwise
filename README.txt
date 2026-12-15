@@ -1,0 +1,1 @@
+Printerhelpwise Guide — seven-page static website. Open index.html or upload all files together. Before publication add verified operator identity and contact details, review privacy and legal text for actual hosting practices. No contact form backend or tracking included.
